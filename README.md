@@ -49,11 +49,14 @@ Mechanical Engineering methodology translated into sovereign software ecosystems
 
 ## 🚀 Current Direction
 
-Building toward rich spatial awareness systems, including multi-optical room mapping and WiFi CSI-based movement tracking, with direct pipelines into sovereign reasoning engines.
+JuniorCloud LLC develops a specialized ecosystem of high-efficiency, low-power autonomous systems and edge-native AI. Core focus is the shift from power-intensive centralized compute to decentralized ternary-weight architectures using 1.58-bit (BitNet b1.58) quantization, cutting energy and memory use on mobile and embedded hardware.
+JuniorHome is the local-first edge home and central orchestration hub (~45 W envelope, Apple Silicon M4/M1 Metal). It runs BitNet ternary weights, TDA/SVD topological memory, spiking LIF automata, and hyper-dimensional compute on the local node. It coordinates:
 
-**JuniorCloudLLC developmental framework**, a specialized ecosystem focused on high-efficiency, **low-power autonomous systems** and edge-native artificial intelligence. Central to this initiative is the transition from power-intensive centralized computing to decentralized **ternary-weight architectures**, which utilize 1.58-bit model quantization to dramatically reduce energy consumption and memory usage on mobile and embedded hardware. This framework encompasses a diverse range of projects, including **real-time vehicle control**, quantitative finance telemetry, and assistive input technologies like the **Crispy Mouse project**. Strategically, the system leverages a **decoupled architecture** that separates intensive machine learning inference from cryptographic ledger consensus to ensure scalability and local reliability. By integrating tools such as **Apache Spark and Google BigQuery**, the framework enables sophisticated, data-dense modeling while maintaining hardware-agnostic performance across **Apple Silicon and ARM-based platforms**. Ultimately, these documents outline a roadmap for democratizing advanced AI through sustainable, **local-first computing** and a specialized suite of developer SDKs.
----
+JuniorStock — edge-native sovereign quant trading (Web3Node + StocksNode → UniversalAssetNode)
+JuniorLLM / JuniorOS — local LLM suite, OS overlay, AIE, skill-pin tree, overnight automation
+BitNet-mlx + AGI_SDK / BitNet-Intel — ternary inference, ModelRouter, Second Brain, agentic workflows
+Web3Node / JuniorSolana — decentralized tx and Solana-native hardfork
+Assistive input (Crispy Mouse lineage), spatial/robotics paths (JuniorDrive), and supporting tools (JuniorPiThon, etc.)
 
-<p align="center">
-  <i>"Optimize for power-efficient, logic-dense engineering. Eliminate bloat."</i>
-</p>
+Architecture is deliberately decoupled: intensive ML inference stays separate from cryptographic ledger consensus for scalability and local reliability. Hardware-agnostic performance targets Apple Silicon and ARM while remaining fully local-first.
+Roadmap: democratize advanced AI through sustainable, local-first computing and a focused suite of developer SDKs.
