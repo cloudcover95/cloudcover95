@@ -18,8 +18,31 @@ Mechanical Engineering methodology translated into sovereign software ecosystems
 - **Protocol:** `goldend-osai-omega/1` — rate 0.05, `mint/socket/model_pull` false by default, loopback / stdio only.
 - **Compute core:** Winsor-P95 → trit `{-1,0,1}` → I2_S packing. Adjacent quantizers (per-channel, group-wise). Trit MCP kernel (C11/NEON/SWAR) for batch-1 GEMV.
 - **Hub:** JuniorHome — six runtimes (`vault`, `media`, `notes`, `stock`, `cad`, `os`), Gaia-mesh receipts, pin-driven security defaults, dialect identity.
-- **Layers:** tiny / mini / short / long — phase-0 and small phase-1 local; larger work operator-gated.
-- **Infrastructure:** 100% local-first and air-gapped by default. ~45 W envelope on Apple Silicon and edge hardware.
+- **Model layers:** tiny / mini / short / long — phase-0 and small phase-1 local; larger work operator-gated.
+
+### Hardware stack
+
+| Tier | Hardware | Role |
+|------|----------|------|
+| Primary | Apple Silicon (M4 / M1), ~45 W | Hub, trit kernel, FieldCore, local trainers |
+| Edge | Raspberry Pi 5 / Pi Zero 2 W, ESP32, ATmega32U4 | Sensor ingest, HMI (crispy-mouse), low-power nodes |
+| Workstation | Windows + NVIDIA (optional) | Operator-gated larger phases only; not the default path |
+| Sensors | LiDAR / TrueDepth, Tobii Eye Tracker 5 | Spatial (JuniorOmega) and assistive input |
+
+All tiers stay local-first. No unsolicited model pull. Loopback / stdio between processes.
+
+### Code layers
+
+| Layer | What runs | Where |
+|-------|-----------|-------|
+| L0 — Protocol | Receipts, pin defaults, dialect identity, Flagstaff gates | Gaia mesh, `goldend` / `osai` |
+| L1 — Kernel | Trit MCP (C11/NEON/SWAR), I2_S pack, air-gap filter | `kernel/trit_mcp` |
+| L2 — Data | Tritvec store / index / compiler, Obsidian vault | `kernel/tritvec`, `~/.juniorhome/notes` |
+| L3 — Runtimes | Six Home runtimes + engine adapters | `vault` `media` `notes` `stock` `cad` `os` |
+| L4 — Models | Tiny/mini trainers, FieldCore ticks, local envelopes | `kernel/train`, `kernel/fieldcore` |
+| L5 — Coordination | Short plans, long-horizon skeletons, kinship apps | `kernel/stack`, `kernel/kinship` |
+
+Each layer emits or consumes Gaia receipts. Higher layers do not bypass lower-layer constraints.
 
 ## 🔭 Core Ecosystem
 
@@ -60,8 +83,8 @@ Mechanical Engineering methodology translated into sovereign software ecosystems
 
 ## 🚀 Current Direction
 
-JuniorCloud LLC builds a local-first, edge-native stack centered on JuniorHome. Intensive inference stays on-device; cryptographic or on-chain paths stay decoupled from U.S. equity routing. Hardware targets Apple Silicon and ARM inside a ~45 W envelope.
+JuniorCloud LLC builds a local-first, edge-native stack centered on JuniorHome. Intensive inference stays on-device; cryptographic or on-chain paths stay decoupled from U.S. equity routing. Hardware spans Apple Silicon, Raspberry Pi, and microcontroller nodes inside a local-first envelope, with larger phases operator-gated.
 
-End-user custom models are tiny/mini envelopes trained or distilled locally from the user’s own data or from checkpoints already on disk. No unsolicited model pull. Larger training remains operator-gated.
+End-user custom models are tiny/mini envelopes trained or distilled locally from the user’s own data or from checkpoints already on disk. No unsolicited model pull.
 
 Roadmap: keep the protocol stable, extend the trit kernel and tritvec surfaces, and let the six Home runtimes consume the same receipt and pin defaults.
