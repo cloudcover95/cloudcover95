@@ -13,7 +13,7 @@ Mechanical engineer building production-grade, air-gapped technology with deep f
 
 ## ⚙️ Architecture & Methodology
 
-Mechanical Engineering methodology translated into sovereign software ecosystems. Strict adherence to mathematical structure, discrete boundaries, and deterministic behavior over brute-force scaling or cloud dependency.
+Engineering and sciences methodology translated into sovereign software ecosystems. Strict adherence to mathematical structure, discrete boundaries, and deterministic behavior over brute-force scaling or cloud dependency.
 
 - **Protocol:** `goldend-osai-omega/1` — rate 0.05, `mint/socket/model_pull` false by default, loopback / stdio only.
 - **Compute core:** Winsor-P95 → trit `{-1,0,1}` → I2_S packing. Adjacent quantizers (per-channel, group-wise). Trit MCP kernel (C11/NEON/SWAR) for batch-1 GEMV.
