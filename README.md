@@ -15,48 +15,53 @@ Mechanical engineer building production-grade, air-gapped technology with deep f
 
 Mechanical Engineering methodology translated into sovereign software ecosystems. Strict adherence to mathematical structure, discrete boundaries, and deterministic behavior over brute-force scaling or cloud dependency.
 
-- **Mathematical Core:** Singular Value Decomposition ($A = U \Sigma V^T$), Topological Data Analysis (TDA), kinematic embeddings, continuous manifolds, and identity drift analysis.
-- **Infrastructure Philosophy:** 100% local-first and air-gapped by default. Designed for extreme power efficiency on Apple Silicon (M-series Metal) and edge hardware.
-- **Data & Execution:** High-density columnar storage (`.parquet`), deterministic macro execution, and low-latency sensor-to-action pipelines.
+- **Protocol:** `goldend-osai-omega/1` — rate 0.05, `mint/socket/model_pull` false by default, loopback / stdio only.
+- **Compute core:** Winsor-P95 → trit `{-1,0,1}` → I2_S packing. Adjacent quantizers (per-channel, group-wise). Trit MCP kernel (C11/NEON/SWAR) for batch-1 GEMV.
+- **Hub:** JuniorHome — six runtimes (`vault`, `media`, `notes`, `stock`, `cad`, `os`), Gaia-mesh receipts, pin-driven security defaults, dialect identity.
+- **Layers:** tiny / mini / short / long — phase-0 and small phase-1 local; larger work operator-gated.
+- **Infrastructure:** 100% local-first and air-gapped by default. ~45 W envelope on Apple Silicon and edge hardware.
 
 ## 🔭 Core Ecosystem
 
-| System            | Domain                        | Focus                                                                 |
-|-------------------|-------------------------------|-----------------------------------------------------------------------|
-| **`BitNet-mlx`**      | Edge AI & Inference           | MLX-native 1.58-bit ternary quantization + proprietary math kernel    |
-| **`JuniorStock`**     | Sovereign Quant               | Low-power, high-fidelity quantitative consensus and execution engine  |
-| **`crispy-mouse`**    | Deterministic Execution       | Low-latency input layer and macro automation for OS control & robotics |
-| **`JuniorMemSys`**    | Memory Infrastructure         | Topological long-term structured memory for autonomous agents         |
-| **`JuniorOmega`**     | Spatial Computing             | LiDAR / TrueDepth sensing and fabrication pipelines                   |
+| System | Domain | Focus |
+|--------|--------|-------|
+| **JuniorHome** | Edge hub & orchestration | Six runtimes, Gaia receipts, pin defaults, tritvec vault, local tiny/mini trainers, FieldCore |
+| **BitNet-mlx** | Edge AI & inference | MLX-native 1.58-bit ternary quantization; I2_S pack path |
+| **JuniorLLM** | Local models & kinship | Skill-pin tree, kinship primitives, FieldCore consumer, layer-stack pointer |
+| **JuniorStock** | Sovereign quant | Own-capital research signals, privilege-split gate, paper default |
+| **JuniorQuant** | Quant research | Low-power ternary signal research; decoupled from live routing |
+| **web3node** | Local math node | Ternary / dynamical stubs; decoupled from U.S. equity routing |
+| **JuniorSOL** | On-chain research | Optional consumer of consensus vault; non-custodial, paper default |
+| **crispy-mouse** | Deterministic input | Low-latency HMI; maps into `os` / `media` runtimes |
+| **JuniorMemSys-Suite** | Memory infrastructure | Topological memory; vectors can land in tritvec |
+| **JuniorOmega** | Spatial computing | LiDAR / TrueDepth → fabrication; maps into `cad` |
+| **JuniorDrive** | Sim / robotics | Trit kinematic core (SVD rinsed); maps into `cad` |
+| **JuniorFetch** | Local retrieval | Offline file search; maps into `notes` + tritvec |
+| **JuniorPython-Suite** | Local tooling | Tool registry; maps into `os` |
 
-## 🛠 Technical Baseline
+## 🛠 Technicals
+
+- **Trit MCP kernel** — C11, NEON unrolled GEMV, 64-bit SWAR fallback, stdio JSON-RPC, air-gap path filter.
+- **Tritvec** — append-only I2_S vector store, in-memory index, Hamming search, compiler to local inference specs.
+- **Gaia mesh** — append-only JSONL receipts, 16-hex SHA-256 closes, local consensus over recent closes.
+- **Dialects** — `goldend`, `home`, `tritvec`, `trit`, `osai` with homogeneous `(dialect, op, sig)` identity.
+- **FieldCore** — `n=32`, `cap=64`, `trit-energy` backend, tick → I2_S + receipt.
+- **Trainers** — `tiny` (phase 0) and `mini` (phase 1) local SGD + ternarize; on-disk distillation into tritvec.
+- **Pin defaults** — `binding/custodial/model_pull/mint/socket` false, `rate` 0.05, `paper` true.
+- **Compiler** — IR → lower → trit-kernel op sequence + Gaia receipt.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLX-005571?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Parquet-4B8BBE?style=for-the-badge&logo=apacheparquet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zsh-1E2328?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/C11-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/I2__S-1.58--bit-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/local--first-air--gapped-green?style=for-the-badge" />
 </p>
-
-**Core Competencies:**
-- Advanced Linear Algebra & Matrix Methods (SVD, Manifolds, Eigen-analysis)
-- Topological Data Analysis (TDA) & Geometric Deep Learning
-- Kinematic Systems & Multi-Modal Sensor Fusion
-- Deterministic Execution & Real-time Control Systems
-- Sovereign / Air-Gapped System Architecture
 
 ## 🚀 Current Direction
 
-JuniorCloud LLC develops a specialized ecosystem of high-efficiency, low-power autonomous systems and edge-native AI. Core focus is the shift from power-intensive centralized compute to decentralized ternary-weight architectures using 1.58-bit (BitNet b1.58) quantization, cutting energy and memory use on mobile and embedded hardware.
-JuniorHome is the local-first edge home and central orchestration hub (~45 W envelope, Apple Silicon M4/M1 Metal). It runs BitNet ternary weights, TDA/SVD topological memory, spiking LIF automata, and hyper-dimensional compute on the local node. It coordinates:
+JuniorCloud LLC builds a local-first, edge-native stack centered on JuniorHome. Intensive inference stays on-device; cryptographic or on-chain paths stay decoupled from U.S. equity routing. Hardware targets Apple Silicon and ARM inside a ~45 W envelope.
 
-JuniorStock — edge-native sovereign quant trading (Web3Node + StocksNode → UniversalAssetNode)
-JuniorLLM / JuniorOS — local LLM suite, OS overlay, AIE, skill-pin tree, overnight automation
-BitNet-mlx + AGI_SDK / BitNet-Intel — ternary inference, ModelRouter, Second Brain, agentic workflows
-Web3Node / JuniorSolana — decentralized tx and Solana-native hardfork
-Assistive input (Crispy Mouse lineage), spatial/robotics paths (JuniorDrive), and supporting tools (JuniorPiThon, etc.)
+End-user custom models are tiny/mini envelopes trained or distilled locally from the user’s own data or from checkpoints already on disk. No unsolicited model pull. Larger training remains operator-gated.
 
-Architecture is deliberately decoupled: intensive ML inference stays separate from cryptographic ledger consensus for scalability and local reliability. Hardware-agnostic performance targets Apple Silicon and ARM while remaining fully local-first.
-Roadmap: democratize advanced AI through sustainable, local-first computing and a focused suite of developer SDKs.
+Roadmap: keep the protocol stable, extend the trit kernel and tritvec surfaces, and let the six Home runtimes consume the same receipt and pin defaults.
