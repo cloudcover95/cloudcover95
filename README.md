@@ -3,9 +3,68 @@
 # Nicolas Regoli
 **Founder @ JuniorCloud LLC**
 
+
 *Sovereign edge systems • Math-first deterministic design*
 
 Mechanical engineer building production-grade, air-gapped technology with deep focus on advanced mathematics and data systems. Applying first-principles physical engineering methodology to high-performance autonomous software and real-world sensing systems.
+
+
+Opensource Developing: JuniorHome - Local-first OS & compute hub for JuniorCloud LLC. Ships a bootable Linux 6.18 kernel package + POSIX/Apple Silicon runtime with 1.58-bit ternary (I2_S) math, goldend-osai-omega/1 deterministic gates, and sub-ms local indexing—orchestrating OSai, JuniorLLM, JuniorOmega, Web3Node, and JuniorStock across edge to multi-node hardware.
+
+
+## 🚀 Current Direction
+
+Utilizing AI for the first time, as a mechanical engineer, I am building air-gapped technology with deep focus on advanced mathematics and data systems. Applying first-principles physical engineering methodology to autonomous software and sensing systems on Apple silicon and edge-native compute envelopes.
+
+Current Focus (all development is open source live on git)
+Core Compute & Orchestration
+JuniorHome — Local-first ~45 W edge hub (Apple Silicon / M-series Metal). Central runtime that orchestrates the full stack: BitNet-Intel (WorkflowEngine + ModelRouter + Second Brain), web3node, SwiftApp client, ports, rails, surfaces, and overnight automation.
+BitNet-mlx — Core math engine: MLX-native 1.58-bit ternary quantization, AbsMean scaling, DynamicBitLinear, combinatorial TDA.
+JuniorLLM + AGI_SDK — Layered local inference ports, ModelRouter, agentic workflows, and ternary intelligence.
+JuniorMemSys-Suite — High-fidelity topological memory palace (Bit Drift + TDA meshes).
+JuniorPython-Suite — Local-first workflow / automation layer with dynamic module loading and BitNet runner.
+Spatial, Sensing & Fabrication
+JuniorOmega — LiDAR / TrueDepth → topological processing → Blender / G-code / CNC pipelines.
+crispy-mouse — Sov.PIO (Pneumatic-Inertial-Optical) high-fidelity input SDK with kinematic dampening and deterministic macro-automata.
+Field Applications & Suites
+JuniorClimbs — Sovereign offline-first climbing gym management (POS, members, digital waivers, safety, scheduling) with SpatialTernaryAutomata for LiDAR hold analysis and movement tracking.
+JuniorCoach — Local-first coaching / organization suite (athlete tracking, practice planning, rosters, PT timelines, parent communication).
+JuniorEngrTools — mechanical engineering toolkit (motion/force, structural, FEA, bolt analysis, accounting, Obsidian knowledge ports).
+JuniorStock — Edge quant, Web3 inference, and local simulation kernels under the same power and determinism constraints
+
+JuniorCloud LLC builds a local-first, edge-native stack centered on JuniorHome. Intensive inference stays on-device; cryptographic or on-chain paths stay decoupled from U.S. equity routing. Hardware spans Apple Silicon, Raspberry Pi, and microcontroller nodes inside a local-first envelope, with larger phases operator-gated.
+
+End-user custom models are tiny/mini envelopes trained or distilled locally from the user’s own data or from checkpoints already on disk. No unsolicited model pull.
+
+**Roadmap:**
+
+Protocol lock — goldend-osai-omega/1, rate 0.05, mint/socket/model_pull false, receipt chain stability across repos
+
+Trit kernel hardening — NEON/SWAR correctness, Linux x86_64 parity, air-gap path filter
+
+Tritvec — index, compiler, vault workflow for local distillation
+
+Layer stack — tiny/mini local trainers; short plans; long-horizon skeleton (operator-gated)
+
+Six runtimes — vault, media, notes, stock, cad, os, plus engine adapters (Fetch, Drive, Python)
+
+**Natural next goals**
+
+Linux AI OS surface — the “Original Linux AI OS” goal: a minimal userspace that boots into the six runtimes + trit kernel without a full desktop dependency. JuniorHome as the session, not an app inside someone else’s session.
+
+Home module expansion — optional modules under existing runtimes (notes/fetch, cad/drive, os/python) rather than new core runtimes. Dialects already describe the ops; modules should emit them.
+
+Training / inference completion — phase-0/1 tiny and mini loops exist; next is bit-exact parity between Python T0 and C kernel on trained weights, plus a clean “operator approves external compute” gate for anything past mini.
+
+UI expansion — thin 127.0.0.1 viewports over the runtimes (pattern is live). Obsidian remains the notes brain; a local dashboard can show Gaia closes, FieldCore ticks, and layer status without becoming a cloud console.
+
+Receipt and dialect coverage — every new module and trainer path should emit a Gaia receipt and carry a dialect identity. That is the drift prevention.
+
+Cross-repo pointer hygiene — the gap analysis already listed repos that still lack a one-line Home pointer (MemSys, AGI_SDK, BitNet-mlx, Climbs, Coach, EngrTools, Poker, PiThon, crispy-mouse, stocksnode). Low effort, high consistency.
+
+Compliance surfaces stay paper-default — privilege-split gate, SOL vault, kinship polls. Any live path stays behind an explicit operator toggle.
+
+Hardware envelope docs — the profile now has the tier table; the OS and UI work should state which tier they target (M-series primary, Pi/ESP32 edge, workstation only when operator-gated).
 
 </div>
 
@@ -81,38 +140,4 @@ Each layer emits or consumes Gaia receipts. Higher layers do not bypass lower-la
   <img src="https://img.shields.io/badge/local--first-air--gapped-green?style=for-the-badge" />
 </p>
 
-## 🚀 Current Direction
 
-JuniorCloud LLC builds a local-first, edge-native stack centered on JuniorHome. Intensive inference stays on-device; cryptographic or on-chain paths stay decoupled from U.S. equity routing. Hardware spans Apple Silicon, Raspberry Pi, and microcontroller nodes inside a local-first envelope, with larger phases operator-gated.
-
-End-user custom models are tiny/mini envelopes trained or distilled locally from the user’s own data or from checkpoints already on disk. No unsolicited model pull.
-
-**Roadmap:**
-
-Protocol lock — goldend-osai-omega/1, rate 0.05, mint/socket/model_pull false, receipt chain stability across repos
-
-Trit kernel hardening — NEON/SWAR correctness, Linux x86_64 parity, air-gap path filter
-
-Tritvec — index, compiler, vault workflow for local distillation
-
-Layer stack — tiny/mini local trainers; short plans; long-horizon skeleton (operator-gated)
-
-Six runtimes — vault, media, notes, stock, cad, os, plus engine adapters (Fetch, Drive, Python)
-
-**Natural next goals**
-
-Linux AI OS surface — the “Original Linux AI OS” goal: a minimal userspace that boots into the six runtimes + trit kernel without a full desktop dependency. JuniorHome as the session, not an app inside someone else’s session.
-
-Home module expansion — optional modules under existing runtimes (notes/fetch, cad/drive, os/python) rather than new core runtimes. Dialects already describe the ops; modules should emit them.
-
-Training / inference completion — phase-0/1 tiny and mini loops exist; next is bit-exact parity between Python T0 and C kernel on trained weights, plus a clean “operator approves external compute” gate for anything past mini.
-
-UI expansion — thin 127.0.0.1 viewports over the runtimes (pattern is live). Obsidian remains the notes brain; a local dashboard can show Gaia closes, FieldCore ticks, and layer status without becoming a cloud console.
-
-Receipt and dialect coverage — every new module and trainer path should emit a Gaia receipt and carry a dialect identity. That is the drift prevention.
-
-Cross-repo pointer hygiene — the gap analysis already listed repos that still lack a one-line Home pointer (MemSys, AGI_SDK, BitNet-mlx, Climbs, Coach, EngrTools, Poker, PiThon, crispy-mouse, stocksnode). Low effort, high consistency.
-
-Compliance surfaces stay paper-default — privilege-split gate, SOL vault, kinship polls. Any live path stays behind an explicit operator toggle.
-
-Hardware envelope docs — the profile now has the tier table; the OS and UI work should state which tier they target (M-series primary, Pi/ESP32 edge, workstation only when operator-gated).
